@@ -1,5 +1,5 @@
 require("dotenv").config();
-const config = require("./config.json");
+client.login(process.env.TOKEN);
 const db = require("./db");
 const tracker = require("./tracker");
 
@@ -405,5 +405,6 @@ client.on("interactionCreate", async (interaction) => {
 // Debug hard errors
 process.on("unhandledRejection", (reason) => console.error("🔥 unhandledRejection:", reason));
 process.on("uncaughtException", (err) => console.error("🔥 uncaughtException:", err));
+
 
 client.login(process.env.DISCORD_TOKEN);
